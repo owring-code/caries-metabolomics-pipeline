@@ -1,0 +1,31 @@
+# Python
+target/.venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Data & results
+data/
+results/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Reports / large outputs
+*.pdf
+*.png
+*.svg
+
+# Archives
+*.zip
+*.rar
